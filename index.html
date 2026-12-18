@@ -18,6 +18,9 @@
     <meta property="og:image" content="https://danielinpoo.github.io/cv_web/assets/images/avatar.jpg">
     <meta name="twitter:card" content="summary">
 
+    <link rel="alternate" hreflang="es" href="https://danielinpoo.github.io/cv_web/">
+    <link rel="alternate" hreflang="en" href="https://danielinpoo.github.io/cv_web/index_en.html">
+
     <link rel="icon" href="assets/images/avatar.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +36,7 @@
         "jobTitle": "Tech Lead · AI Engineer",
         "url": "https://danielinpoo.github.io/cv_web/",
         "image": "https://danielinpoo.github.io/cv_web/assets/images/avatar.jpg",
-        "address": { "@type": "PostalAddress", "addressLocality": "Mixco", "addressCountry": "GT" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Ciudad de Guatemala", "addressCountry": "GT" },
         "sameAs": [
             "https://www.linkedin.com/in/devdaniel17/",
             "https://github.com/DanielinPOO"
@@ -50,6 +53,11 @@
              Encabezado
              ================================================================ -->
         <header class="hero">
+            <nav class="lang-switch no-print" aria-label="Idioma">
+                <a href="index.html" aria-current="page" lang="es">ES</a>
+                <a href="index_en.html" hreflang="en" lang="en">EN</a>
+            </nav>
+
             <img class="hero__photo" src="assets/images/avatar.jpg" width="148" height="148"
                 alt="Foto de Josué Daniel Mínchez">
 
@@ -64,7 +72,7 @@
                 </p>
 
                 <ul class="hero__meta">
-                    <li><i class="fa fa-map-marker" aria-hidden="true"></i>Mixco, Guatemala</li>
+                    <li><i class="fa fa-map-marker" aria-hidden="true"></i>Ciudad de Guatemala</li>
                     <li><i class="fa fa-globe" aria-hidden="true"></i>Remoto · Híbrido</li>
                     <li><i class="fa fa-graduation-cap" aria-hidden="true"></i>Ingeniero en Ciencias y Sistemas
                     </li>
@@ -238,8 +246,16 @@
                                         </li>
                                         <li>Desarrollo end-to-end de funcionalidades: del servicio backend a la app
                                             Ionic/Angular en iOS y Android.</li>
-                                        <li>Continuidad en la evolución de las integraciones nativas y plugins
-                                            personalizados de la app.</li>
+                                        <li>Estrategia de calidad: pruebas unitarias y de integración (JUnit,
+                                            Espresso, XCTest), pipelines CI/CD y revisiones de código para reducir
+                                            fallos en producción.</li>
+                                        <li>Patrones y buenas prácticas (MVVM, Repository, Dependency Injection,
+                                            Factory) para mejorar la mantenibilidad y testabilidad del código.</li>
+                                        <li>Optimización del flujo de desarrollo con IA (Claude, GitHub Copilot,
+                                            Gemini Pro) para generación de código, debugging y documentación, e
+                                            implementación de agentes de IA para tareas repetitivas.</li>
+                                        <li>Mentoría técnica: entrevistas, evaluaciones de desempeño y revisiones
+                                            de código para elevar la calidad del equipo.</li>
                                         <li>Colaboración con equipos de desarrollo, QA y negocio para llevar
                                             funcionalidades a producción.</li>
                                     </ul>
@@ -249,6 +265,9 @@
                                         <li class="chip">Angular</li>
                                         <li class="chip">Ionic</li>
                                         <li class="chip">REST</li>
+                                        <li class="chip">CI/CD</li>
+                                        <li class="chip">JUnit</li>
+                                        <li class="chip chip--ai">IA en el desarrollo</li>
                                     </ul>
                                 </div>
 
@@ -266,8 +285,8 @@
                                             <b>AppDynamics</b> (monitoreo de rendimiento), <b>Google Pay</b>,
                                             <b>Apple Pay</b>, <b>Click to Pay</b> (pagos digitales) y <b>NFC</b>.
                                         </li>
-                                        <li>Desarrollo de plugins nativos personalizados para Ionic (Java, vía
-                                            Cordova).</li>
+                                        <li>Diseño y desarrollo de módulos nativos y plugins personalizados para
+                                            Ionic (Java/Swift, vía Cordova).</li>
                                         <li>Gestión de la capa media que comunica los servicios bancarios con la
                                             aplicación.</li>
                                         <li>Atención directa a proveedores y al cliente bancario para la toma de
@@ -500,7 +519,7 @@
                                 rel="noopener noreferrer">linkedin.com/in/devdaniel17</a></li>
                         <li><i class="fa fa-github" aria-hidden="true"></i><a href="https://github.com/DanielinPOO"
                                 target="_blank" rel="noopener noreferrer">github.com/DanielinPOO</a></li>
-                        <li><i class="fa fa-map-marker" aria-hidden="true"></i><span>Mixco, Guatemala</span></li>
+                        <li><i class="fa fa-map-marker" aria-hidden="true"></i><span>Ciudad de Guatemala</span></li>
                     </ul>
                 </section>
 
@@ -560,6 +579,20 @@
                     </div>
 
                     <div class="skill-group">
+                        <h3 class="skill-group__title">Calidad y arquitectura</h3>
+                        <ul class="chips">
+                            <li class="chip chip--neutral">JUnit</li>
+                            <li class="chip chip--neutral">Espresso</li>
+                            <li class="chip chip--neutral">XCTest</li>
+                            <li class="chip chip--neutral">CI/CD</li>
+                            <li class="chip chip--neutral">MVVM</li>
+                            <li class="chip chip--neutral">Repository · DI</li>
+                            <li class="chip chip--neutral">Microservicios</li>
+                            <li class="chip chip--neutral">Serverless</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
                         <h3 class="skill-group__title">Datos</h3>
                         <ul class="chips">
                             <li class="chip chip--neutral">MySQL</li>
@@ -601,9 +634,10 @@
                     <h2 class="section__title" id="competencias">Competencias</h2>
                     <ul class="plain-list">
                         <li>Comunicación técnica clara con equipos, clientes y negocio</li>
-                        <li>Resolución de problemas complejos</li>
+                        <li>Mentalidad de producto: priorización basada en riesgo y valor</li>
+                        <li>Mentoría y desarrollo de talento</li>
+                        <li>Adaptabilidad y resolución de problemas complejos</li>
                         <li>Aprendizaje autodirigido y actualización continua</li>
-                        <li>Colaboración y trabajo en equipo</li>
                     </ul>
                 </section>
 
@@ -650,8 +684,13 @@
                 return parseInt(parts[0], 10) * 12 + (parseInt(parts[1], 10) - 1);
             }
 
-            function plural(n, one, many) {
-                return n + ' ' + (n === 1 ? one : many);
+            var en = document.documentElement.lang === 'en';
+            var words = en
+                ? { year: ['yr', 'yrs'], month: ['mo', 'mos'] }
+                : { year: ['año', 'años'], month: ['mes', 'meses'] };
+
+            function plural(n, forms) {
+                return n + ' ' + (n === 1 ? forms[0] : forms[1]);
             }
 
             // Duración de cada puesto, contando el mes de inicio y el de fin (como LinkedIn).
@@ -664,8 +703,8 @@
                 var years = Math.floor(total / 12);
                 var months = total % 12;
                 var text = [];
-                if (years) text.push(plural(years, 'año', 'años'));
-                if (months) text.push(plural(months, 'mes', 'meses'));
+                if (years) text.push(plural(years, words.year));
+                if (months) text.push(plural(months, words.month));
                 el.textContent = ' · ' + text.join(' ');
             });
 
