@@ -1,1270 +1,687 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
-    <title>Daniel Mínchez | Personal CV</title>
-    <!-- Meta -->
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="media/bg/23.webp">
+    <title>Josué Daniel Mínchez | Tech Lead · AI Engineer · Full Stack &amp; Mobile</title>
+    <meta name="description"
+        content="Tech Lead y AI Engineer con más de 7 años llevando software a producción. Banca móvil (pagos, biometría, NFC), Java/Spring Boot, Ionic/Angular, iOS/Android y soluciones con LLMs, agentes y automatización.">
+    <meta name="author" content="Josué Daniel Mínchez Velásquez">
+
+    <!-- Vista previa al compartir el enlace -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Josué Daniel Mínchez | Tech Lead · AI Engineer">
+    <meta property="og:description"
+        content="Tech Lead de banca móvil y AI Engineer. Integraciones end-to-end, Java/Spring Boot, Ionic/Angular, iOS/Android y soluciones con IA.">
+    <meta property="og:url" content="https://danielinpoo.github.io/cv_web/">
+    <meta property="og:image" content="https://danielinpoo.github.io/cv_web/assets/images/avatar.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="assets/images/avatar.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/css/cv.css">
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900" rel="stylesheet">
-
-
-    <!-- Global CSS
-    <link rel="stylesheet" href="/assets/plugins/bootstrap/css/bootstrap.min.css">
-    <link id="theme-style2" rel="stylesheet" href="css/styles.css">
--->
-    <!-- <link rel="stylesheet" href="assets/plugins/font-awesome/css/all.css"> -->
-
-    <!-- Theme CSS -->
-    <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
-
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Josué Daniel Mínchez Velásquez",
+        "jobTitle": "Tech Lead · AI Engineer",
+        "url": "https://danielinpoo.github.io/cv_web/",
+        "image": "https://danielinpoo.github.io/cv_web/assets/images/avatar.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "Mixco", "addressCountry": "GT" },
+        "sameAs": [
+            "https://www.linkedin.com/in/devdaniel17/",
+            "https://github.com/DanielinPOO"
+        ],
+        "knowsAbout": ["Liderazgo técnico", "Desarrollo móvil", "Java", "Spring Boot", "Ionic", "Angular", "iOS", "Android", "Large Language Models", "Agentes de IA", "Automatización"]
+    }
+    </script>
 </head>
 
 <body>
-    <div class="wrapper">
-        <div class="main-wrapper">
-            <article class="resume-wrapper text-center position-relative">
-                <div class="resume-wrapper-inner mx-auto text-left bg-white shadow-lg">
-                    <header class="resume-header pt-4 pt-md-0">
-                        <div class="media flex-column flex-md-row">
-                            <img class="mr-3 img-fluid picture mx-auto" style="width: 16.5%;height: auto;"
-                                src="assets/images/profile2.jpg" alt=>
-                            <div class="media-body p-4 d-flex flex-column flex-md-row mx-auto mx-lg-0">
-                                <div class="primary-info">
-                                    <h1 class="name mt-0 mb-0 text-white text-uppercase">Josué Daniel Mínchez Velásquez
-                                    </h1>
-                                    <div class="title mb-0">Ingeniero en Ciencias y Sistemas | Desarrollador Senior
-                                        FullStack | Experto en Desarrollo Movil.</div>
-                                    <!--<div class="title mb-3">Ingeniería en ciencias y sistemas en<a href="https://portal.ingenieria.usac.edu.gt/"> USAC - GT </a></div>-->
-                                    <ul class="list-unstyled">
-                                        </i> Contáctame:</li>
-                                        <li><i class="fa fa-envelope" data-fa-transform="    grow-3"></i>
-                                            danielminchez@gmail.com</li>
-                                        <li>
-                                            <a href="https://api.whatsapp.com/send?phone=50235881608&text=%C2%A1Hola!%20Quisiera%20agendar%20una%20reuni%C3%B3n%20contigo"
-                                                target="_blank" rel="noopener noreferrer">
-                                                <i class="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp
-                                            </a>
+    <main class="sheet">
+
+        <!-- ================================================================
+             Encabezado
+             ================================================================ -->
+        <header class="hero">
+            <img class="hero__photo" src="assets/images/avatar.jpg" width="148" height="148"
+                alt="Foto de Josué Daniel Mínchez">
+
+            <div class="hero__info">
+                <h1 class="hero__name">Josué Daniel Mínchez Velásquez</h1>
+                <p class="hero__headline">
+                    Tech Lead<span class="sep">·</span>AI Engineer<span class="sep">·</span>Full Stack &amp; Mobile
+                </p>
+                <p class="hero__sub">
+                    Integraciones end-to-end en banca: pagos, biometría y NFC · LLMs, agentes y automatización
+                    con IA · Java/Spring Boot · Ionic/Angular · iOS/Android
+                </p>
+
+                <ul class="hero__meta">
+                    <li><i class="fa fa-map-marker" aria-hidden="true"></i>Mixco, Guatemala</li>
+                    <li><i class="fa fa-globe" aria-hidden="true"></i>Remoto · Híbrido</li>
+                    <li><i class="fa fa-graduation-cap" aria-hidden="true"></i>Ingeniero en Ciencias y Sistemas
+                    </li>
+                </ul>
+
+                <nav class="hero__links" aria-label="Contacto">
+                    <a class="btn" href="mailto:danielminchez@gmail.com">
+                        <i class="fa fa-envelope" aria-hidden="true"></i>danielminchez@gmail.com
+                    </a>
+                    <a class="btn" href="https://www.linkedin.com/in/devdaniel17/" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="fa fa-linkedin" aria-hidden="true"></i>LinkedIn
+                    </a>
+                    <a class="btn" href="https://github.com/DanielinPOO" target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-github" aria-hidden="true"></i>GitHub
+                    </a>
+                    <a class="btn no-print"
+                        href="https://api.whatsapp.com/send?phone=50235881608&text=%C2%A1Hola!%20Quisiera%20agendar%20una%20reuni%C3%B3n%20contigo"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-whatsapp" aria-hidden="true"></i>WhatsApp
+                    </a>
+                    <button class="btn btn--primary no-print" type="button" id="download-pdf">
+                        <i class="fa fa-download" aria-hidden="true"></i>Descargar PDF
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ================================================================
+             Cifras destacadas
+             ================================================================ -->
+        <section class="stats" aria-label="Cifras destacadas">
+            <div class="stat">
+                <div class="stat__value"><span data-years-since="2019-10">7</span>+ años</div>
+                <div class="stat__label">llevando software a producción</div>
+            </div>
+            <div class="stat">
+                <div class="stat__value">3 puestos</div>
+                <div class="stat__label">en 2 años: Mobile → Full Stack → Tech Lead</div>
+            </div>
+            <div class="stat">
+                <div class="stat__value">6 SDKs</div>
+                <div class="stat__label">críticos integrados en banca: biometría, pagos, NFC y monitoreo</div>
+            </div>
+            <div class="stat stat--ai">
+                <div class="stat__value">IA aplicada</div>
+                <div class="stat__label">LLMs, agentes y automatización para pymes desde 2025</div>
+            </div>
+        </section>
+
+        <div class="body">
+
+            <!-- ============================================================
+                 Columna principal
+                 ============================================================ -->
+            <div class="main">
+
+                <section class="section summary" aria-labelledby="perfil">
+                    <h2 class="section__title" id="perfil">Perfil</h2>
+                    <p>
+                        <strong>Tech Lead y Full Stack Engineer</strong> con más de 7 años llevando software a
+                        producción en banca, telecomunicaciones, distribución comercial y recursos humanos. Hoy
+                        lidero técnicamente el equipo de banca móvil de Business Development Group y soy el puente
+                        entre desarrollo, proveedores de tecnología y negocio. En poco más de dos años pasé de
+                        Ingeniero Senior Mobile a Full Stack Senior y luego a Tech Lead, sin dejar de escribir
+                        código.
+                    </p>
+                    <p>
+                        Desde 2025 construyo, de forma independiente, <strong>soluciones con IA para pymes en
+                            Guatemala</strong>: funcionalidades con LLMs (OpenAI, Claude, Gemini), automatizaciones y
+                        agentes, y aplicaciones desarrolladas con asistentes de código como Claude Code, Google
+                        Antigravity y GitHub Copilot, siempre con revisión y criterio técnico propio.
+                    </p>
+                    <p>
+                        Me desenvuelvo mejor donde la ingeniería se encuentra con el negocio: entender el contexto,
+                        integrarme con sistemas de terceros y entregar soluciones de punta a punta. Es el perfil de
+                        un <strong>Forward Deployed Engineer</strong>, y así es como me gusta trabajar.
+                    </p>
+
+                    <ul class="value-list">
+                        <li><b>Del problema a producción:</b> traduzco necesidades de negocio y documentación técnica
+                            compleja en soluciones que funcionan, de la app al backend.</li>
+                        <li><b>Integraciones en entornos regulados:</b> biometría, monitoreo, pagos digitales y NFC,
+                            con plugins nativos a medida para iOS y Android.</li>
+                        <li><b>Comunicación técnica con stakeholders:</b> reuniones y demos con proveedores, y
+                            escenarios técnicos explicados a Product Owners, Project Managers y Scrum Masters.</li>
+                        <li><b>Ownership:</b> atiendo incidentes críticos en producción y respondo por el resultado
+                            técnico del equipo.</li>
+                        <li><b>Criterio técnico:</b> evalúo SDKs, plugins y nuevas versiones, y decido qué adoptar y
+                            cuándo.</li>
+                    </ul>
+                </section>
+
+                <section class="section" aria-labelledby="experiencia">
+                    <h2 class="section__title" id="experiencia">Experiencia</h2>
+
+                    <div class="timeline">
+
+                        <!-- Business Development Group -->
+                        <article class="job job--group">
+                            <div class="job__head">
+                                <h3 class="job__company">Business Development Group, S.A.</h3>
+                                <span class="job__where">Guatemala · Remoto · Jornada completa</span>
+                            </div>
+                            <p class="job__context">Aplicación de banca móvil de un banco altamente reconocido en
+                                Guatemala (Ionic/Angular + iOS/Android nativo).</p>
+
+                            <div class="progression">
+
+                                <div class="role">
+                                    <div class="role__head">
+                                        <h4 class="role__title">Tech Lead | Banca Móvil · Full Stack &amp; Mobile<span
+                                                class="role__badge">Actual</span></h4>
+                                        <span class="role__time">sept. 2026 – actualidad<span class="duration"
+                                                data-start="2026-09"></span></span>
+                                    </div>
+                                    <p class="role__summary">Lidero técnicamente la célula de desarrollo. Soy el
+                                        punto de enlace entre el equipo, los proveedores de tecnología y la gestión
+                                        del proyecto, y mantengo un rol hands-on como desarrollador full stack.</p>
+
+                                    <p class="role__group">Liderazgo del equipo</p>
+                                    <ul class="bullets">
+                                        <li>Distribuyo historias de usuario, bugs e incidentes según la experiencia,
+                                            las fortalezas y el dominio de cada desarrollador sobre los módulos del
+                                            producto.</li>
+                                        <li>Resuelvo directamente los incidentes que el equipo no logra cerrar y
+                                            respondo por el resultado técnico de la célula.</li>
+                                        <li>Punto de escalamiento ante incidentes críticos en producción, con
+                                            disponibilidad fuera del horario laboral.</li>
+                                    </ul>
+
+                                    <p class="role__group">Proveedores, arquitectura y tecnología</p>
+                                    <ul class="bullets">
+                                        <li>Represento técnicamente al equipo en reuniones y demostraciones con
+                                            proveedores.</li>
+                                        <li>Analizo la documentación técnica de primera mano y la traduzco en
+                                            lineamientos y tareas accionables para el equipo.</li>
+                                        <li>Evalúo nuevas versiones de SDKs y plugins, analizo la viabilidad de
+                                            incorporar nuevos y decido su actualización o adopción.</li>
+                                    </ul>
+
+                                    <p class="role__group">Gestión de proyecto y calidad</p>
+                                    <ul class="bullets">
+                                        <li>Enlace técnico con Project Manager, Product Owner y Scrum Master:
+                                            resuelvo dudas y explico escenarios técnicos para la toma de decisiones.
                                         </li>
+                                        <li>Recibo, analizo y priorizo los reportes de bugs del equipo de QA.</li>
+                                        <li>Llevo el control y seguimiento formal de actividades y acuerdos con los
+                                            stakeholders.</li>
+                                    </ul>
 
+                                    <ul class="chips" aria-label="Aptitudes">
+                                        <li class="chip">Liderazgo técnico</li>
+                                        <li class="chip">Gestión de proveedores</li>
+                                        <li class="chip">Gestión de incidentes</li>
+                                        <li class="chip">Scrum</li>
+                                        <li class="chip">Jira</li>
                                     </ul>
                                 </div>
-                                <!--//primary-info-->
-                                <div class="secondary-info ml-md-auto mt-2">
-                                    <ul class="resume-social list-unstyled">
-                                        <li class="mb-3"><a href="https://github.com/DanielinPOO"><span
-                                                    class="fa-container text-center mr-2"><i
-                                                        class="fa fa-github"></i></span>DanielinPOO</a></li>
+
+                                <div class="role">
+                                    <div class="role__head">
+                                        <h4 class="role__title">Desarrollador Full Stack Senior</h4>
+                                        <span class="role__time">sept. 2025 – ago. 2026<span class="duration"
+                                                data-start="2025-09" data-end="2026-08"></span></span>
+                                    </div>
+                                    <p class="role__summary">Ascenso a perfil full stack: además del frontend móvil,
+                                        asumí el desarrollo backend de la plataforma de banca móvil.</p>
+                                    <ul class="bullets">
+                                        <li>Desarrollo y mantenimiento de servicios backend con Java y Spring Boot.
+                                        </li>
+                                        <li>Desarrollo end-to-end de funcionalidades: del servicio backend a la app
+                                            Ionic/Angular en iOS y Android.</li>
+                                        <li>Continuidad en la evolución de las integraciones nativas y plugins
+                                            personalizados de la app.</li>
+                                        <li>Colaboración con equipos de desarrollo, QA y negocio para llevar
+                                            funcionalidades a producción.</li>
+                                    </ul>
+                                    <ul class="chips" aria-label="Aptitudes">
+                                        <li class="chip">Java</li>
+                                        <li class="chip">Spring Boot</li>
+                                        <li class="chip">Angular</li>
+                                        <li class="chip">Ionic</li>
+                                        <li class="chip">REST</li>
                                     </ul>
                                 </div>
-                                <!--//secondary-info-->
+
+                                <div class="role">
+                                    <div class="role__head">
+                                        <h4 class="role__title">Ingeniero Senior de Desarrollo Móvil</h4>
+                                        <span class="role__time">sept. 2024 – ago. 2025<span class="duration"
+                                                data-start="2024-09" data-end="2025-08"></span></span>
+                                    </div>
+                                    <p class="role__summary">Desarrollo de la aplicación de banca móvil con
+                                        Ionic/Angular y configuración nativa en iOS y Android.</p>
+                                    <ul class="bullets">
+                                        <li>Integración de SDKs de terceros con configuración nativa iOS/Android:
+                                            <b>Facephi</b> (biometría y verificación de identidad),
+                                            <b>AppDynamics</b> (monitoreo de rendimiento), <b>Google Pay</b>,
+                                            <b>Apple Pay</b>, <b>Click to Pay</b> (pagos digitales) y <b>NFC</b>.
+                                        </li>
+                                        <li>Desarrollo de plugins nativos personalizados para Ionic (Java, vía
+                                            Cordova).</li>
+                                        <li>Gestión de la capa media que comunica los servicios bancarios con la
+                                            aplicación.</li>
+                                        <li>Atención directa a proveedores y al cliente bancario para la toma de
+                                            decisiones sobre la aplicación.</li>
+                                        <li>Mantenimiento y evolución de la app en producción, trabajo con Scrum y
+                                            documentación técnica con UML.</li>
+                                    </ul>
+                                    <ul class="chips" aria-label="Aptitudes">
+                                        <li class="chip">Ionic</li>
+                                        <li class="chip">Cordova</li>
+                                        <li class="chip">Angular</li>
+                                        <li class="chip">Java</li>
+                                        <li class="chip">Android Studio</li>
+                                        <li class="chip">Xcode</li>
+                                        <li class="chip">UML</li>
+                                    </ul>
+                                </div>
 
                             </div>
-                            <!--//media-body-->
-                        </div>
-                        <!--//media-->
-                    </header>
-                    <div class="resume-body p-5">
+                        </article>
 
-                        <section class="resume-section summary-section mb-5">
-                            <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Carrera
-                                profesional</h2>
-                            <div class="resume-section-content text-justify">
-                                <p>
-                                    Ingeniero de Software Senior con más de 6 años de experiencia en el diseño,
-                                    desarrollo y mantenimiento de aplicaciones móviles y web. Especializado en
-                                    tecnologías como React, Angular, Ionic, Flutter, Ionic, así como en el desarrollo nativo utilizando Java y
-                                    Kotlin para android nativo, Swift para iOS Nativo y de lado de Frameworks Web JavaScript.
-                                    <br><br>
-                                    Cuento con un conocimiento sólido en todo el ciclo de vida del software, desde la
-                                    captura y análisis de requerimientos hasta la entrega y mantenimiento de soluciones
-                                    en producción. Mi fortaleza en la interpretación de necesidades del usuario me
-                                    permite construir flujos de aplicación eficientes y centrados en la experiencia del
-                                    cliente.
-                                    <br><br>
-                                    Adicional, poseo una sólida formación en
-                                    desarrollo backend, trabajando con tecnologías como PHP y Node.js para la creación
-                                    de APIs seguras, eficientes y escalables. Domino bases de datos relacionales y no
-                                    relacionales, así como la integración de servicios en la nube en AWS o GCP, lo que
-                                    me permite diseñar arquitecturas robustas y de alto rendimiento.
-                                    <br><br>
-                                    Actualmente, complemento mis proyectos incorporando conceptos de inteligencia
-                                    artificial y machine learning, buscando añadir valor a las soluciones mediante
-                                    automatización y análisis de datos.
-                                    <br><br>
-                                    Mi perfil integral me permite abordar proyectos de extremo a extremo, garantizando
-                                    calidad, escalabilidad y un enfoque estratégico en cada entrega.
-                                    <br><br>
-                                    Como profesional, me considero un individuo paciente, cooperativo y líder. Creo
-                                    firmemente en la importancia de fomentar un ambiente de trabajo armonioso, donde
-                                    todas las ideas sean valoradas y aprovechadas al máximo. Mi enfoque se basa en la
-                                    colaboración, el respeto y la innovación, siempre buscando superar expectativas y
-                                    entregar productos de alta calidad.
-
+                        <!-- IA para pymes -->
+                        <article class="job job--ai">
+                            <div class="job__head">
+                                <h3 class="job__company">Profesional independiente</h3>
+                                <span class="job__where">Guatemala · Autónomo</span>
                             </div>
-                        </section>
-                        <div class="row">
-                            <div class="col-lg-9">
 
-                                <section class="resume-section experience-section mb-3">
-
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">
-                                        Experiencia laboral</h2>
-                                    <div class="resume-section-content">
-                                        <div class="resume-timeline position-relative">
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">SENIOR
-                                                            MOBILE DEVELOPER IONIC & NATIVE ANDROID/IOS – BUSINESS
-                                                            DEVELOPMENT GROUP, S.A</h3>
-                                                        <div class="resume-company-name ml-auto">Edificio Namara Zona 13
-                                                            - Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">01/10/2024 – actualidad</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Desarrollador Senior para aplicación bancaría altamente
-                                                            reconocida en Guatemala.</p>
-                                                        <ul>
-                                                            <li>Team Lead de equipo, acargo de la toma de decisiones y
-                                                                dirrecciones del equipo de desarrollo.</li>
-                                                                
-                                                            <li>Elaboración y mantenimiento de plugins para Ionic, realizados con Java y puestos a funcionar en Ionic por medio de Cordova.</li>
-
-                                                            <li>Alta atención con los proveedores y cliente bancario
-                                                                para la toma de decisiones en la aplicación.</li>
-
-                                                            <li>Manejo de la metodología SCRUM para la dirección de los
-                                                                proyectos</li>
-
-                                                            <li>Team Lead de equipo, acargo de la toma de decisiones y
-                                                                dirrecciones del equipo de desarrollo.</li>
-
-                                                            <li>Integración de múltilpes SDK en aplicación ionic y
-                                                                configuración nativa iOS y Android</li>
-
-                                                            <li>Mantenimiento de aplicación bancaría para dispositivos
-                                                                móviles con Ionic.</li>
-
-                                                            <li>Colaboración con múltiples equipos de desarrollo.</li>
-
-                                                            <li>Diagramación UML.</li>
-
-                                                            <li>Gestión de Capa Media para comunicar servicios bancarios
-                                                                hacía la aplicación.</li>
-
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Lenguajes de programación:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">JavaScript</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Java</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Herramientas utilizadas:</h4>
-                                                    <ul class="list-inline">
-
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Android
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">xCode</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Jira</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Github</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Code</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Servicio de
-                                                                VPN</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Arquitectura de software:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Cliente-Servidor</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Microservicios</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">REST</span></li>
-
-                                                    </ul>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">SENIOR
-                                                            FLUTTER DEVELOPER – FREELANCE</h3>
-                                                        <div class="resume-company-name ml-auto">Autónomo - Guatemala
-                                                        </div>
-                                                    </div>
-                                                    <div class="resume-position-time">01/09/2024 – actualidad</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Desarrollo de aplicación de gestión de servicios telefónicos
-                                                            para empresa internacional de telefonía.</p>
-                                                        <ul>
-                                                            <li>Liderazgo de equipo de desarrollo.</li>
-
-                                                            <li>Realizar entrevistas a aspirantes.</li>
-
-                                                            <li>Realizar evaluación y revisión de código a
-                                                                desarrolladores.</li>
-
-                                                            <li>Estimación de tiempo según HU.</li>
-
-                                                            <li>Diseño de arquitectura de la aplicación.</li>
-
-                                                            <li>Patrón de diseño y control de estados con BLOC.</li>
-
-                                                            <li>Manejo de interfaces.</li>
-
-                                                            <li>Consumo de API.</li>
-
-                                                            <li>Control de clase base para respuesta de servicios,
-                                                                manejo de token de sesión y control de código de
-                                                                errores.</li>
-
-                                                            <li>Creación de tema global para la aplicación.</li>
-
-                                                            <li>Manejo de rutas.</li>
-
-                                                        </ul>
-
-                                                        <p>Levantar sistema de renta de vehículos (plantilla).</p>
-
-                                                        <ul>
-                                                            <li>Control de estados con provider.</li>
-
-                                                            <li>Solución de errores.</li>
-
-                                                            <li>Conectar aplicación con servicios de terceros como
-                                                                Firebase y OneSignal.</li>
-
-                                                            <li>Conectar aplicación con backend elaborado en PHP y
-                                                                gestión del backend.</li>
-
-                                                            <li>Control de backoffice.</li>
-
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Lenguajes de programación:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Dart</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Herramientas utilizadas:</h4>
-                                                    <ul class="list-inline">
-
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Android
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">xCode</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Github</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Code</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Framework de desarrollo:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Flutter</span>
-                                                        </li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Bases
-                                                        de datos:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SQLite</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Despliegue en tiendas:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AppStore</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PlayStore</span>
-                                                        </li>
-
-                                                    </ul>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">TEAM
-                                                            LEAD - SENIOR MOBILE DEVELOPER – DIGITAL GEKO</h3>
-                                                        <div class="resume-company-name ml-auto">Zona 9 Edificio Etisa -
-                                                            Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">02/07/2024 – 30/09/2024</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Gestión de proyecto banca móvil.</p>
-                                                        <ul>
-                                                            <li>Análisis de requerimientos de proyectos en aplicación
-                                                                bancaría.</li>
-
-                                                            <li>Estimación de requerimientos.</li>
-
-                                                            <li>Administrar el uso de recursos para las distintas
-                                                                actividades de los proyectos.</li>
-
-                                                            <li>Control y gestión de multiples equipos de
-                                                                desarrolladores.</li>
-
-                                                            <li>Soporte en desarrollo en Android y iOS nativo.</li>
-
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Lenguajes de programación:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Java</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Swift</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Herramientas utilizadas:</h4>
-                                                    <ul class="list-inline">
-
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Android
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">xCode</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Jira</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Github</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Code</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Arquitectura de software:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Cliente-Servidor</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Microservicios</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">REST</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Bases
-                                                        de datos:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SQLite</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Despliegue en tiendas:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AppStore</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PlayStore</span>
-                                                        </li>
-
-                                                    </ul>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">
-                                                            DESARROLLADOR MOVIL – EASYGO</h3>
-                                                        <div class="resume-company-name ml-auto">Zona 9 Edificio Etisa -
-                                                            Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">01/09/2023 – 01/07/2024</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Gestión en multiples proyectos de software multiplataforma.
-                                                        </p>
-                                                        <ul>
-                                                            <li>Gestión de un stack completo de aplicación - web y
-                                                                móvil.</li>
-
-                                                            <li>Creación de nuevos modulos dentro de las aplicaciones.
-                                                            </li>
-
-                                                            <li>Análisis de requerimientos y estimación de tiempos.</li>
-
-                                                            <li>Manejo de consola de AWS</li>
-
-                                                            <li>Implementación de analiticas con Facebook Analytics</li>
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Lenguajes de programación:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">JavaScript</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Dart</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Herramientas utilizadas:</h4>
-                                                    <ul class="list-inline">
-
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Android
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">xCode</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AzureDevOps</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Github</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Code</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AWS</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Meta
-                                                                Business</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Serverless</span>
-                                                        </li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Arquitectura de software:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Cliente-Servidor</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Microservicios</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">REST</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Frameworks utilizados:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Ionic</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">React</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Flutter</span>
-                                                        </li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Desarrollo web:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">HTML</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SASS</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Bases
-                                                        de datos:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Dynamo</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">MySQL</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Consola AWS:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Lambda</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">CloudWatch</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Dynamo</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">API
-                                                                Gateway</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Cognito</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Amplify</span>
-                                                        </li>
-
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Despliegue en tiendas:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AppStore</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PlayStore</span>
-                                                        </li>
-
-                                                    </ul>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">
-                                                            DESARROLLADOR MOVIL – RESEARCHMOBILE</h3>
-                                                        <div class="resume-company-name ml-auto">Carretera al Salvador -
-                                                            Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">03/10/2019 – 01/09/2023</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Desarollo móvil utilizando Android Studio y xCode</p>
-                                                        <ul>
-                                                            <li>Encargado de múltiples proyectos para los dispositivos
-                                                                iOS y Android con código fuente en Swift, Objective-C,
-                                                                Java y Kotlin respectivamente.</li>
-
-                                                            <li>Desarrollo de aplicaciones en lenguajes Swift, Java,
-                                                                Kotlin y Dart.</li>
-
-                                                            <li>Desarrollo de aplicaciones con SDK de Google Flutter.
-                                                            </li>
-
-                                                            <li>Atención al cliente.</li>
-
-                                                            <li>Colaboración en la gestión de proyectos.</li>
-                                                    </div>
-                                                </div>
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">
-                                                            DESARROLLADOR DE SOFTWARE – RESEARCHMOBILE</h3>
-                                                        <div class="resume-company-name ml-auto">Carretera al Salvador -
-                                                            Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">03/10/2019 – 01/09/2023</div>
-                                                    <div class="resume-timeline-item-desc">
-                                                        <p>Gestión en multiples proyectos de software.</p>
-                                                        <ul>
-                                                            <li>Facilitar comunicación cercana con los clientes para
-                                                                organizar y planificar desarrollos adaptados a sus
-                                                                necesidades y objetivos.</li>
-
-                                                            <li>Desarrollo de aplicaciones web utilizando python en un
-                                                                entorno de desarrollo linux.</li>
-
-                                                            <li>Desarrollo de scripts en python para análisis de
-                                                                información.</li>
-
-                                                            <li>Desarrollo de scripts en python para recaudar
-                                                                información.</li>
-
-                                                            <li>Utilización de multiples ambientes virtuales para
-                                                                manejar distintos proyectos en python.</li>
-
-                                                            <li>Desarrollo de web scraping con python.</li>
-
-                                                            <li>Mantenimiento de servicios para comunicación entre
-                                                                aplicaciones en PHP.</li>
-
-                                                            <li>Desarrollo de aplicaciones moviles lenguajes Swift,
-                                                                Java, Kotlin y Dart.</li>
-                                                        </ul>
-                                                    </div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Lenguajes de programación:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Kotlin</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Java</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Dart</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Python</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">JavaScript</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">C++</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Basic</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">C#</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PHP</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Swift</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Objective-C</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Herramientas utilizadas:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">xCode</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Android
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Insomnia</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Github</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Code</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Visual
-                                                                Studio</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SQLServer</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Slack</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Notion</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Asana</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Click Up</span>
-                                                        </li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Frameworks utilizados:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Flutter</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">NodeJs</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Bootstrap</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SwiftUI</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">UIKit</span></li>
-
-                                                    </ul>
-
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Desarrollo web:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">HTML</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">CSS</span></li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Bases
-                                                        de datos:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Oracle</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">MySQL</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SQLServer</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">SQLite</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PostgreSQL</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Patrones de diseño:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Singleton</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Adapter</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Decorator</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">State</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Builder</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Delegate</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Arquitectura de software:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">MVC</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">MVVM</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">REST</span></li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Cliente-Servidor</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">Microservicios</span>
-                                                        </li>
-
-                                                    </ul>
-                                                    <h4 class="resume-timeline-item-desc-heading font-weight-bold">
-                                                        Despliegue en tiendas:</h4>
-                                                    <ul class="list-inline">
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AppStore</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">PlayStore</span>
-                                                        </li>
-
-                                                        <li class="list-inline-item"><span
-                                                                class="badge badge-primary badge-pill">AppGallery</span>
-                                                        </li>
-
-                                                    </ul>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">TÉCNICO
-                                                            DE INFORMÁTICA</h3>
-                                                        <div class="resume-company-name ml-auto">Hospital General San
-                                                            Juan de Dios - Guatemala</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">24/10/2017 – 03/12/2017</div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <p>Asistía personalmente a las oficinas de los empleados a resolver
-                                                        diversidad de problemas con sus ordenadores, impresoras u otro
-                                                        equipo relacionado a la informática.</p>
-
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-
-                                            </article>
-                                        </div>
-                                        <!--//resume-timeline-->
+                            <div class="job__card">
+                                <div class="role">
+                                    <div class="role__head">
+                                        <h4 class="role__title">AI Engineer | Soluciones con IA para pymes<span
+                                                class="role__badge">Actual</span></h4>
+                                        <span class="role__time">jun. 2025 – actualidad<span class="duration"
+                                                data-start="2025-06"></span></span>
                                     </div>
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3 pt-3">
-                                        EDUCACIÓN</h2>
-                                    <div class="resume-section-content">
-                                        <div class="resume-timeline position-relative">
-
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">PERITO
-                                                            EN INFORMATICA Y BACHILLERATO INDUSTRIAL</h3>
-                                                        <div class="resume-company-name ml-auto">Instituto Emiliani
-                                                            Somascos.</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time"> 2017- 2019.</div>
-                                                </div>
-
-                                            </article>
-                                            <article class="resume-timeline-item position-relative pb-5">
-
-                                                <div class="resume-timeline-item-header mb-2">
-                                                    <div class="d-flex flex-column flex-md-row">
-                                                        <h3 class="resume-position-title font-weight-bold mb-1">
-                                                            INGENIERIA EN CIENCIAS Y SISTEMAS </h3>
-                                                        <div class="resume-company-name ml-auto">Universidad de San
-                                                            Carlos de Guatemala.</div>
-                                                    </div>
-                                                    <!--//row-->
-                                                    <div class="resume-position-time">2020 - 2025</div>
-                                                </div>
-                                                <!--//resume-timeline-item-header-->
-                                                <div class="resume-timeline-item-desc">
-                                                    <p>Carrera finalizada.</p>
-                                                </div>
-                                                <!--//resume-timeline-item-desc-->
-                                            </article>
-                                        </div>
-                                        <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3 pt-3">
-                                            REFERENCIAS LABORALES</h2>
-                                        <div class="resume-section-content">
-                                            <div class="resume-timeline position-relative">
-
-                                                <article class="resume-timeline-item position-relative pb-5">
-
-                                                    <div class="resume-timeline-item-header mb-2">
-                                                        <div class="d-flex flex-column flex-md-row">
-                                                            <h3 class="resume-position-title font-weight-bold mb-1">
-                                                                Josue Orozco</h3>
-                                                            <div class="resume-company-name ml-auto">Desarrollador de
-                                                                software – Blue medical</div>
-                                                        </div>
-                                                        <!--//row-->
-                                                        <div class="resume-position-time">Tel: +502 5862 1362</div>
-                                                    </div>
-                                                </article>
-                                                <article class="resume-timeline-item position-relative pb-5">
-
-                                                    <div class="resume-timeline-item-header mb-2">
-                                                        <div class="d-flex flex-column flex-md-row">
-                                                            <h3 class="resume-position-title font-weight-bold mb-1">José
-                                                                Mejía</h3>
-                                                            <div class="resume-company-name ml-auto">Gerente área de
-                                                                desarrollo – EasyGo</div>
-                                                        </div>
-                                                        <!--//row-->
-                                                        <div class="resume-position-time">Tel: +502 5460 0580</div>
-                                                    </div>
-                                                </article>
-                                                <article class="resume-timeline-item position-relative pb-5">
-
-                                                    <div class="resume-timeline-item-header mb-2">
-                                                        <div class="d-flex flex-column flex-md-row">
-                                                            <h3 class="resume-position-title font-weight-bold mb-1">
-                                                                David Blanco</h3>
-                                                            <div class="resume-company-name ml-auto">Jefe de
-                                                                departamento de desarrollo de software – Researchmobile
-                                                            </div>
-                                                        </div>
-                                                        <!--//row-->
-                                                        <div class="resume-position-time">Tel: +502 5632 2182</div>
-                                                    </div>
-                                                </article>
-                                            </div>
-                                </section>
-                                <!--//experience-section-->
+                                    <p class="role__summary">En paralelo a mi rol principal, diseño y construyo
+                                        soluciones con IA para pequeñas y medianas empresas (pymes) en Guatemala:
+                                        desde entender el proceso del negocio hasta dejar la solución funcionando.
+                                    </p>
+                                    <ul class="bullets">
+                                        <li><b>IA dentro del producto:</b> chatbots, asistentes y funcionalidades que
+                                            integran modelos de lenguaje (LLMs) vía API —OpenAI, Claude y Gemini— en
+                                            aplicaciones web y móviles.</li>
+                                        <li><b>Automatización con IA:</b> flujos y agentes que automatizan procesos
+                                            repetitivos del negocio.</li>
+                                        <li><b>Desarrollo acelerado con IA:</b> aplicaciones y sistemas web
+                                            construidos con agentes y asistentes de código (Claude Code, Google
+                                            Antigravity, GitHub Copilot, ChatGPT), con revisión y criterio técnico
+                                            propio.</li>
+                                        <li><b>Trabajo directo con dueños y equipos</b> de cada negocio:
+                                            levantamiento de requerimientos, prototipado rápido e implementación.
+                                        </li>
+                                    </ul>
+                                    <ul class="chips" aria-label="Aptitudes">
+                                        <li class="chip chip--ai">IA generativa</li>
+                                        <li class="chip chip--ai">LLMs</li>
+                                        <li class="chip chip--ai">Agentes de IA</li>
+                                        <li class="chip chip--ai">Automatización de procesos</li>
+                                        <li class="chip chip--ai">Prompt engineering</li>
+                                        <li class="chip chip--ai">Claude Code</li>
+                                        <li class="chip chip--ai">OpenAI API</li>
+                                        <li class="chip chip--ai">Gemini</li>
+                                    </ul>
+                                </div>
                             </div>
-                            <div class="col-lg-3">
+                        </article>
 
-                                <section class="resume-section skills-section mb-5">
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">
-                                        Habilidades &amp; Aptitudes</h2>
-                                    <div class="resume-section-content">
-                                        <div class="resume-skill-item">
-                                            <h4 class="resume-skills-cat font-weight-bold">Resolución de problemas</h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Habilidad para abordar y solucionar problemas complejos relacionados
-                                                    con el desarrollo de software de manera efectiva y creativa.
-                                                </li>
-                                            </ul>
-                                            <h4 class="resume-skills-cat font-weight-bold">Aprendizaje autodirigido</h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Capacidad para mantenerse actualizado con las últimas tendencias y
-                                                    tecnologías en el ámbito del desarrollo móvil mediante la búsqueda
-                                                    activa de recursos y formación continua.
-                                                </li>
-                                            </ul>
-                                            <h4 class="resume-skills-cat font-weight-bold">Habilidades de comunicación
-                                            </h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Capacidad para expresar ideas técnicas de manera clara y concisa,
-                                                    tanto para colegas de desarrollo como para clientes y usuarios
-                                                    finales.
-                                                </li>
-                                            </ul>
-                                            <h4 class="resume-skills-cat font-weight-bold">Conocimiento de metodologías
-                                                ágiles</h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Experiencia en el uso de metodologías como Scrum o Kanban para una
-                                                    gestión efectiva de proyectos y equipos de desarrollo.
-                                                </li>
-                                            </ul>
-                                            <h4 class="resume-skills-cat font-weight-bold">Diseño de interfaz de usuario
-                                                (UI) y experiencia de usuario (UX)</h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Entender y aplicar principios de diseño para crear interfaces
-                                                    atractivas y experiencias de usuario intuitivas en las aplicaciones
-                                                    móviles.
-                                                </li>
-                                            </ul>
-                                            <h4 class="resume-skills-cat font-weight-bold">Colaboración en equipo</h4>
-                                            <ul class="list-unstyled mb-4">
-
-                                                <li class="mb-2">
-                                                    Capacidad para trabajar de manera efectiva en equipo, comunicarse
-                                                    claramente y participar en la resolución conjunta de desafíos
-                                                    técnicos.
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <!--resume-section-content-->
-                                </section>
-                                <!--//skills-section-->
-
-                                <section class="resume-section education-section mb-5">
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Contacto
-                                        Personal</h2>
-                                    <div class="resume-section-content">
-                                        <ul class="list-unstyled">
-
-                                            <li class="mb-2">
-                                                <div class="resume-degree font-weight-bold">Teléfono:</div>
-                                                <div class="resume-degree-org">35881608</div>
-                                                <div class="resume-degree-time">WhastApp - Telegram - Signal</div>
-                                            </li>
-
-                                            <li class="mb-2">
-                                                <div class="resume-degree font-weight-bold">Dirección:</div>
-                                                <div class="resume-degree-org">28-08, 3 AVENIDA SAN JOSE LA COMUNIDAD
-                                                    ZONA 10 DE MIXCO CONDOMINIO VILLAS PALERMO</div>
-                                            </li>
-
-
-
-                                        </ul>
-                                    </div>
-                                </section>
-                                <!--//education-section-->
-
-                                <section class="resume-section language-section mb-5">
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Idiomas
-                                    </h2>
-                                    <div class="resume-section-content">
-                                        <ul class="list-unstyled resume-lang-list">
-
-                                            <li class="mb-2"><span
-                                                    class="resume-lang-name font-weight-bold">Español</span> <small
-                                                    class="text-muted font-weight-normal">(Nativo)</small></li>
-
-                                            <li class="mb-2"><span
-                                                    class="resume-lang-name font-weight-bold">Inglés</span> <small
-                                                    class="text-muted font-weight-normal">(Intermedio)</small></li>
-                                        </ul>
-                                    </div>
-                                </section>
-                                <!--//language-section-->
-
-                                <section class="resume-section interests-section mb-5">
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Intereses
-                                    </h2>
-                                    <div class="resume-section-content">
-                                        <ul class="list-unstyled">
-
-                                            <li class="mb-1">Programación</li>
-                                            <li class="mb-1">Ciencia</li>
-                                            <li class="mb-1">Leer</li>
-                                            <li class="mb-1">Viajar</li>
-                                            <li class="mb-1">Enseñar</li>
-
-                                        </ul>
-                                    </div>
-                                </section>
-                                <!--//interests-section-->
+                        <!-- Flutter freelance -->
+                        <article class="job">
+                            <div class="job__head">
+                                <h3 class="job__company">Profesional independiente</h3>
+                                <span class="job__where">Remoto · Freelance</span>
                             </div>
-                        </div>
-                        <!--//row-->
-                        <div class="row">
-                            <div class="col-lg-7">
-
-                                <!--<section class="resume-section reference-section mb-3">
-                                    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">
-                                        Certificados</h2>
-                                    <div class="resume-section-content">
-                                        <ul class="list-unstyled resume-awards-list">
-
-                                            <li class="mb-2 pl-4 position-relative">
-                                                <i class="resume-award-icon fa-newspaper fas position-absolute"
-                                                    data-fa-transform="shrink-2"></i>
-                                                <div class="resume-award-name"><a
-                                                        href="https://udemy-certificate.s3.amazonaws.com/image/UC-abdfa3c4-c9a2-4ed1-b0f6-72f5a793c519.jpg?v=1605311849000">Flutter:
-                                                        Tu guía completa de desarrollo para IOS y Android</a>, Udemy
-                                                    2020</div>
-
-                                                <div class="resume-award-desc"></div>
-                                            </li>
-
-                                            <li class="mb-2 pl-4 position-relative">
-                                                <i class="resume-award-icon fa-newspaper fas position-absolute"
-                                                    data-fa-transform="shrink-2"></i>
-                                                <div class="resume-award-name"><a
-                                                        href="https://udemy-certificate.s3.amazonaws.com/image/UC-2b0818b4-0118-4b2f-a5ce-bf771568707c.jpg?v=1616700628000">Git
-                                                        y Github 100% práctico.</a>, Udemy 2021</div>
-
-                                                <div class="resume-award-desc"></div>
-                                            </li>
-
-                                            <li class="mb-2 pl-4 position-relative">
-                                                <i class="resume-award-icon fa-newspaper fas position-absolute"
-                                                    data-fa-transform="shrink-2"></i>
-                                                <div class="resume-award-name"><a
-                                                        href="https://udemy-certificate.s3.amazonaws.com/image/UC-eead6760-776d-44e8-8150-5c2b50d78536.jpg?v=1615857047000">Aprende
-                                                        JavaScript y Jquery de 0 a 100</a>, Coursera 2021</div>
-
-                                                <div class="resume-award-desc"></div>
-                                            </li>
-
-
-                                            <li class="mb-2 pl-4 position-relative">
-                                                <i class="resume-award-icon fa-newspaper fas position-absolute"
-                                                    data-fa-transform="shrink-2"></i>
-                                                <div class="resume-award-name"><a
-                                                        href="assets/pdfs/certificación_cursos.pdf">Cursos
-                                                        universitarios</a>, cursos aprobados - cierre de pensum</div>
-
-                                                <div class="resume-award-desc"></div>
-                                            </li>
-
-
-
-                                        </ul>
-                                    </div>
-                                </section>-->
-                                <!--//awards-section-->
+                            <div class="role">
+                                <div class="role__head">
+                                    <h4 class="role__title">Senior Flutter Developer</h4>
+                                    <span class="role__time">ago. 2024 – mar. 2025<span class="duration"
+                                            data-start="2024-08" data-end="2025-03"></span></span>
+                                </div>
+                                <p class="role__summary">Aplicación de gestión de servicios telefónicos para una
+                                    empresa internacional de telefonía.</p>
+                                <ul class="bullets">
+                                    <li>Liderazgo del equipo de desarrollo: entrevistas técnicas a aspirantes,
+                                        revisión de código y estimación de historias de usuario.</li>
+                                    <li>Diseño de la arquitectura de la app con patrón BLoC; clase base para respuestas
+                                        de servicios, manejo de token de sesión y control de códigos de error.</li>
+                                    <li>Tema global, manejo de rutas, interfaces y consumo de APIs.</li>
+                                    <li>Sistema de renta de vehículos (plantilla): estado con Provider, integración con
+                                        Firebase y OneSignal, y backend en PHP con backoffice.</li>
+                                </ul>
+                                <ul class="chips" aria-label="Aptitudes">
+                                    <li class="chip">Flutter</li>
+                                    <li class="chip">Dart</li>
+                                    <li class="chip">BLoC</li>
+                                    <li class="chip">Provider</li>
+                                    <li class="chip">Firebase</li>
+                                    <li class="chip">PHP</li>
+                                </ul>
                             </div>
-                            <div class="col-lg-4">
+                        </article>
 
-                                <!-- <section class="resume-section reference-section mb-3">
-                                            <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Reconocimiento</h2>
-                                            <div class="resume-section-content">
-                                                <ul class="list-unstyled resume-awards-list">
-
-                                                    <li class="mb-2 pl-4 position-relative">
-                                                        <i class="resume-award-icon fas fa-trophy position-absolute" data-fa-transform="shrink-2"></i>
-                                                        <div class="resume-award-name">La mejor idea de desarrollo móvil.</div>
-                                                        <div class="resume-award-desc">Ganador en la propuesta de desarrollo móvil del año.</div>
-                                                    </li>
-
-                                                </ul>
-                                            </div>
-                                        </section>
-                                        //awards-section-->
+                        <!-- Digital Geko -->
+                        <article class="job job--compact">
+                            <div class="job__head">
+                                <h3 class="job__company">Digital Geko</h3>
+                                <span class="job__where">Guatemala · Híbrido</span>
                             </div>
-                        </div>
-                        <!--//row-->
+                            <div class="role">
+                                <div class="role__head">
+                                    <h4 class="role__title">Team Lead – Senior Mobile Developer (Banca móvil)</h4>
+                                    <span class="role__time">jul. 2024 – ago. 2024</span>
+                                </div>
+                                <ul class="bullets">
+                                    <li>Gestión de proyecto de banca móvil: análisis y estimación de requerimientos.
+                                    </li>
+                                    <li>Administración de recursos y coordinación de múltiples equipos de
+                                        desarrolladores.</li>
+                                    <li>Soporte en desarrollo nativo Android e iOS.</li>
+                                </ul>
+                                <ul class="chips" aria-label="Aptitudes">
+                                    <li class="chip">Java</li>
+                                    <li class="chip">Swift</li>
+                                    <li class="chip">Android</li>
+                                    <li class="chip">iOS</li>
+                                    <li class="chip">Jira</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- EasyGo -->
+                        <article class="job job--compact">
+                            <div class="job__head">
+                                <h3 class="job__company">EasyGo</h3>
+                                <span class="job__where">Guatemala · Híbrido</span>
+                            </div>
+                            <div class="role">
+                                <div class="role__head">
+                                    <h4 class="role__title">Desarrollador Móvil</h4>
+                                    <span class="role__time">sept. 2023 – jun. 2024<span class="duration"
+                                            data-start="2023-09" data-end="2024-06"></span></span>
+                                </div>
+                                <ul class="bullets">
+                                    <li>Gestión del stack completo de aplicaciones web y móviles (Ionic con Capacitor
+                                        y Cordova, React y Flutter) y creación de nuevos módulos.</li>
+                                    <li>Backend serverless en AWS: Lambda, API Gateway, Cognito, DynamoDB, RDS,
+                                        CloudWatch y Amplify.</li>
+                                    <li>Integración con Facebook Graph API y Chatwoot; analíticas con Meta.</li>
+                                    <li>Análisis de requerimientos, estimación de tiempos y publicación en App Store y
+                                        Play Store.</li>
+                                </ul>
+                                <ul class="chips" aria-label="Aptitudes">
+                                    <li class="chip">Ionic</li>
+                                    <li class="chip">React</li>
+                                    <li class="chip">Flutter</li>
+                                    <li class="chip">AWS</li>
+                                    <li class="chip">Serverless</li>
+                                    <li class="chip">Azure DevOps</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- Researchmobile -->
+                        <article class="job job--compact">
+                            <div class="job__head">
+                                <h3 class="job__company">Researchmobile</h3>
+                                <span class="job__where">Guatemala</span>
+                            </div>
+                            <div class="role">
+                                <div class="role__head">
+                                    <h4 class="role__title">Desarrollador Móvil y de Software</h4>
+                                    <span class="role__time">oct. 2019 – sept. 2023<span class="duration"
+                                            data-start="2019-10" data-end="2023-09"></span></span>
+                                </div>
+                                <ul class="bullets">
+                                    <li>Proyectos móviles para iOS y Android en Swift, Objective-C, Java, Kotlin y
+                                        Dart/Flutter, publicados en App Store, Play Store y AppGallery.</li>
+                                    <li>Comunicación cercana con clientes para planificar desarrollos según sus
+                                        necesidades y objetivos.</li>
+                                    <li>Aplicaciones web y scripts en Python sobre Linux: análisis y recolección de
+                                        información, y web scraping.</li>
+                                    <li>Mantenimiento de servicios en PHP para la comunicación entre aplicaciones, y
+                                        colaboración en la gestión de proyectos.</li>
+                                </ul>
+                                <ul class="chips" aria-label="Aptitudes">
+                                    <li class="chip">Swift</li>
+                                    <li class="chip">SwiftUI</li>
+                                    <li class="chip">Kotlin</li>
+                                    <li class="chip">Java</li>
+                                    <li class="chip">Flutter</li>
+                                    <li class="chip">Python</li>
+                                    <li class="chip">PHP</li>
+                                    <li class="chip">MVVM</li>
+                                </ul>
+                            </div>
+                        </article>
+
                     </div>
-                    <!--//resume-body-->
-                </div>
-            </article>
+                </section>
 
+                <section class="section" aria-labelledby="educacion">
+                    <h2 class="section__title" id="educacion">Educación</h2>
+                    <div class="edu">
+                        <p class="edu__title">Ingeniería en Ciencias y Sistemas</p>
+                        <p class="edu__meta">Universidad de San Carlos de Guatemala · 2020 – 2025 · Carrera
+                            finalizada</p>
+                    </div>
+                    <div class="edu">
+                        <p class="edu__title">Perito en Informática y Bachillerato Industrial</p>
+                        <p class="edu__meta">Instituto Emiliani Somascos · 2017 – 2019</p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- ============================================================
+                 Barra lateral
+                 ============================================================ -->
+            <aside class="aside">
+
+                <section class="section section--contact" aria-labelledby="contacto">
+                    <h2 class="section__title" id="contacto">Contacto</h2>
+                    <ul class="contact">
+                        <li><i class="fa fa-envelope" aria-hidden="true"></i><a
+                                href="mailto:danielminchez@gmail.com">danielminchez@gmail.com</a></li>
+                        <li><i class="fa fa-phone" aria-hidden="true"></i><span>+502 3588 1608 · WhatsApp, Telegram,
+                                Signal</span></li>
+                        <li><i class="fa fa-linkedin" aria-hidden="true"></i><a
+                                href="https://www.linkedin.com/in/devdaniel17/" target="_blank"
+                                rel="noopener noreferrer">linkedin.com/in/devdaniel17</a></li>
+                        <li><i class="fa fa-github" aria-hidden="true"></i><a href="https://github.com/DanielinPOO"
+                                target="_blank" rel="noopener noreferrer">github.com/DanielinPOO</a></li>
+                        <li><i class="fa fa-map-marker" aria-hidden="true"></i><span>Mixco, Guatemala</span></li>
+                    </ul>
+                </section>
+
+                <section class="section section--skills" aria-labelledby="habilidades">
+                    <h2 class="section__title" id="habilidades">Habilidades técnicas</h2>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">IA aplicada</h3>
+                        <ul class="chips">
+                            <li class="chip chip--ai">LLMs: OpenAI · Claude · Gemini</li>
+                            <li class="chip chip--ai">Agentes de IA</li>
+                            <li class="chip chip--ai">Automatización</li>
+                            <li class="chip chip--ai">Prompt engineering</li>
+                            <li class="chip chip--ai">Claude Code</li>
+                            <li class="chip chip--ai">Google Antigravity</li>
+                            <li class="chip chip--ai">GitHub Copilot</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Mobile</h3>
+                        <ul class="chips">
+                            <li class="chip">Ionic</li>
+                            <li class="chip">Angular</li>
+                            <li class="chip">Capacitor</li>
+                            <li class="chip">Cordova</li>
+                            <li class="chip">Flutter / Dart</li>
+                            <li class="chip">Android (Kotlin · Java)</li>
+                            <li class="chip">iOS (Swift · SwiftUI)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Backend y cloud</h3>
+                        <ul class="chips">
+                            <li class="chip">Java</li>
+                            <li class="chip">Spring Boot</li>
+                            <li class="chip">Node.js</li>
+                            <li class="chip">PHP</li>
+                            <li class="chip">Python</li>
+                            <li class="chip">APIs REST</li>
+                            <li class="chip">AWS</li>
+                            <li class="chip">Firebase</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Integraciones en banca</h3>
+                        <ul class="chips">
+                            <li class="chip">Facephi</li>
+                            <li class="chip">AppDynamics</li>
+                            <li class="chip">Google Pay</li>
+                            <li class="chip">Apple Pay</li>
+                            <li class="chip">Click to Pay</li>
+                            <li class="chip">NFC</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Datos</h3>
+                        <ul class="chips">
+                            <li class="chip chip--neutral">MySQL</li>
+                            <li class="chip chip--neutral">SQL Server</li>
+                            <li class="chip chip--neutral">PostgreSQL</li>
+                            <li class="chip chip--neutral">Oracle</li>
+                            <li class="chip chip--neutral">SQLite</li>
+                            <li class="chip chip--neutral">DynamoDB</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Herramientas y prácticas</h3>
+                        <ul class="chips">
+                            <li class="chip chip--neutral">Git / GitHub</li>
+                            <li class="chip chip--neutral">Gitflow</li>
+                            <li class="chip chip--neutral">Azure DevOps</li>
+                            <li class="chip chip--neutral">Jira</li>
+                            <li class="chip chip--neutral">Postman</li>
+                            <li class="chip chip--neutral">Scrum · Kanban</li>
+                            <li class="chip chip--neutral">UML</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="section section--leadership" aria-labelledby="liderazgo">
+                    <h2 class="section__title" id="liderazgo">Liderazgo</h2>
+                    <ul class="plain-list">
+                        <li>Liderazgo técnico de equipos de desarrollo</li>
+                        <li>Gestión de proveedores tecnológicos</li>
+                        <li>Gestión de incidentes en producción</li>
+                        <li>Priorización de bugs con QA</li>
+                        <li>Entrevistas técnicas y code review</li>
+                        <li>Estimación de historias de usuario</li>
+                    </ul>
+                </section>
+
+                <section class="section section--competencies" aria-labelledby="competencias">
+                    <h2 class="section__title" id="competencias">Competencias</h2>
+                    <ul class="plain-list">
+                        <li>Comunicación técnica clara con equipos, clientes y negocio</li>
+                        <li>Resolución de problemas complejos</li>
+                        <li>Aprendizaje autodirigido y actualización continua</li>
+                        <li>Colaboración y trabajo en equipo</li>
+                    </ul>
+                </section>
+
+                <section class="section section--languages" aria-labelledby="idiomas">
+                    <h2 class="section__title" id="idiomas">Idiomas</h2>
+                    <ul class="lang">
+                        <li>
+                            <span class="lang__name">Español</span><span class="lang__level">Nativo</span>
+                            <span class="lang__bar" aria-hidden="true"><span style="width: 100%"></span></span>
+                        </li>
+                        <li>
+                            <span class="lang__name">Inglés</span><span class="lang__level">Intermedio</span>
+                            <span class="lang__bar" aria-hidden="true"><span style="width: 60%"></span></span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="section section--interests" aria-labelledby="intereses">
+                    <h2 class="section__title" id="intereses">Intereses</h2>
+                    <p class="note">Programación · Ciencia · Lectura · Viajar · Enseñar</p>
+                </section>
+
+                <section class="section section--references" aria-labelledby="referencias">
+                    <h2 class="section__title" id="referencias">Referencias</h2>
+                    <p class="note">Referencias laborales disponibles a solicitud.</p>
+                </section>
+
+            </aside>
         </div>
-    </div>
 
+        <footer class="footer">
+            <span>Josué Daniel Mínchez Velásquez · CV actualizado en diciembre de 2026</span>
+            <span><a href="https://danielinpoo.github.io/cv_web/">danielinpoo.github.io/cv_web</a></span>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            var now = new Date();
+            var nowIndex = now.getFullYear() * 12 + now.getMonth();
+
+            function monthIndex(value) {
+                var parts = value.split('-');
+                return parseInt(parts[0], 10) * 12 + (parseInt(parts[1], 10) - 1);
+            }
+
+            function plural(n, one, many) {
+                return n + ' ' + (n === 1 ? one : many);
+            }
+
+            // Duración de cada puesto, contando el mes de inicio y el de fin (como LinkedIn).
+            document.querySelectorAll('[data-start]').forEach(function (el) {
+                var start = monthIndex(el.getAttribute('data-start'));
+                var endAttr = el.getAttribute('data-end');
+                var end = endAttr ? monthIndex(endAttr) : nowIndex;
+                var total = end - start + 1;
+                if (total < 1) return;
+                var years = Math.floor(total / 12);
+                var months = total % 12;
+                var text = [];
+                if (years) text.push(plural(years, 'año', 'años'));
+                if (months) text.push(plural(months, 'mes', 'meses'));
+                el.textContent = ' · ' + text.join(' ');
+            });
+
+            // Años de experiencia que se actualizan solos.
+            document.querySelectorAll('[data-years-since]').forEach(function (el) {
+                var since = monthIndex(el.getAttribute('data-years-since'));
+                var years = Math.floor((nowIndex - since) / 12);
+                if (years > 0) el.textContent = years;
+            });
+
+            var pdf = document.getElementById('download-pdf');
+            if (pdf) {
+                pdf.addEventListener('click', function () { window.print(); });
+            }
+        })();
+    </script>
 </body>
 
 </html>
