@@ -241,7 +241,7 @@ ul {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border-bottom: 1px solid var(--line);
 }
 
@@ -752,18 +752,6 @@ ul {
     border-left: 0;
     border-top: 1px solid var(--line);
   }
-
-  .stats {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .stat:nth-child(2) {
-    border-right: 0;
-  }
-
-  .stat:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
-  }
 }
 
 @media (max-width: 640px) {
@@ -802,8 +790,18 @@ ul {
     padding: 28px 22px 32px;
   }
 
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
   .stat {
-    padding: 16px 18px;
+    padding: 14px 18px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .stat:last-child {
+    border-bottom: 0;
   }
 
   .stat__value {
@@ -827,7 +825,7 @@ ul {
 @media print {
   body {
     font-size: 9.5pt;
-    line-height: 1.42;
+    line-height: 1.38;
     background: #fff;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -892,7 +890,7 @@ ul {
 
   /* Cifras */
   .stats {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .stat {
@@ -923,7 +921,7 @@ ul {
   }
 
   .section + .section {
-    margin-top: 18px;
+    margin-top: 14px;
   }
 
   .section__title {
@@ -933,8 +931,8 @@ ul {
   .aside {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px 28px;
-    margin-top: 18px;
+    gap: 12px 28px;
+    margin-top: 14px;
     padding: 0 4px;
     background: none;
     border: 0;
@@ -946,22 +944,25 @@ ul {
 
   .section--contact { order: 1; }
   .section--leadership { order: 2; }
-  .section--languages { order: 3; }
+  .section--competencies { order: 3; }
   .section--skills { order: 4; }
-  .section--competencies { order: 5; }
+  .section--languages { order: 5; }
   .section--interests { order: 6; }
   .section--references { order: 7; }
 
+  /* Habilidades en columnas que se llenan de arriba abajo, sin huecos */
   .section--skills {
     grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px 28px;
+    columns: 3;
+    column-gap: 28px;
   }
 
   .section--skills > .section__title {
-    grid-column: 1 / -1;
-    margin-bottom: 0;
+    column-span: all;
+  }
+
+  .section--skills .skill-group {
+    margin-bottom: 8px;
   }
 
   .skill-group + .skill-group {
@@ -982,7 +983,7 @@ ul {
 
   /* Experiencia más compacta */
   .job {
-    padding-bottom: 16px;
+    padding-bottom: 12px;
   }
 
   .role {
@@ -1038,6 +1039,9 @@ ul {
 
   .bullets li,
   .value-list li,
+  .plain-list li,
+  .contact li,
+  .lang li,
   .chips,
   .edu,
   .skill-group,
@@ -1051,8 +1055,12 @@ ul {
   }
 
   .footer {
-    padding: 12px 4px 0;
-    margin-top: 16px;
+    padding: 8px 4px 0;
+    margin-top: 10px;
+  }
+
+  .edu + .edu {
+    margin-top: 8px;
   }
 
   a {
